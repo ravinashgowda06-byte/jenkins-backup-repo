@@ -1,0 +1,12 @@
+Started by user [8mha:////4JFeSGrKoG0ft6ZEvWQMhrQ1Nlm9mwOHAkMmnDusHosTAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAz+EgZu/dLi1CL9xJTczDwAmdyTSsAAAAA=[0mAvinash Jenkins
+Running as SYSTEM
+Building in workspace /var/lib/jenkins/workspace/system-health-check01
+[system-health-check01] $ /bin/sh -xe /tmp/jenkins10725837512287580312.sh
++ cat /proc/cpuinfo
++ ls -lrt
+total 4
+-rw-r--r--. 1 jenkins jenkins 2358 Jun 22 07:16 cpuinfo.txt
++ pwd
+/var/lib/jenkins/workspace/system-health-check01
+Archiving artifacts
+Finished: SUCCESS

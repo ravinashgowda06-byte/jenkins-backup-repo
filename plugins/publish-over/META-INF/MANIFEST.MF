@@ -1,0 +1,24 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.4
+Build-Jdk-Spec: 21
+Specification-Title: Infrastructure plugin for Publish Over X
+Specification-Version: 0.0
+Implementation-Title: Infrastructure plugin for Publish Over X
+Implementation-Version: 238.v1db_583004c9b_
+Group-Id: org.jenkins-ci.plugins
+Artifact-Id: publish-over
+Short-Name: publish-over
+Long-Name: Infrastructure plugin for Publish Over X
+Url: https://github.com/jenkinsci/publish-over-plugin
+Plugin-Version: 238.v1db_583004c9b_
+Hudson-Version: 2.479.3
+Jenkins-Version: 2.479.3
+Plugin-Developers: Bap:bap:bap-jenkins@BapIT.co.uk
+Support-Dynamic-Loading: true
+Plugin-License-Name: The MIT license
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/publish-over-
+ plugin.git
+Plugin-ScmTag: HEAD
+Plugin-ScmUrl: https://github.com/jenkinsci/plugin-pom/publish-over
+Implementation-Build: 1db583004c9b5cf2faba7d02093ce12af65a9101
+
